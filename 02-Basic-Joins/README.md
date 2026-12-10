@@ -5,7 +5,7 @@
 | No. | Problem | Difficulty | Solution |
 |---|---|---|---|
 | 1 | [1378. Replace Employee ID With The Unique Identifier](https://leetcode.com/problems/replace-employee-id-with-the-unique-identifier/) | Easy | [View Solution](./1378-Replace-Employee-ID-With-The-Unique-Identifier.md) |
-| 2 | [1068. Product Sales Analysis I](https://leetcode.com/problems/product-sales-analysis-i/) | Easy | — |
+| 2 | [1068. Product Sales Analysis I](https://leetcode.com/problems/product-sales-analysis-i/) | Easy | [View Solution](./1068-Product-Sales-Analysis-I.md) |
 | 3 | [1581. Customer Who Visited but Did Not Make Any Transactions](https://leetcode.com/problems/customer-who-visited-but-did-not-make-any-transactions/) | Easy | — |
 | 4 | [197. Rising Temperature](https://leetcode.com/problems/rising-temperature/) | Easy | — |
 | 5 | [1661. Average Time of Process per Machine](https://leetcode.com/problems/average-time-of-process-per-machine/) | Easy | — |
