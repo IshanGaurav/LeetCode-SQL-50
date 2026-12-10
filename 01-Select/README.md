@@ -8,8 +8,7 @@
 | 2 | [584. Find Customer Referee](https://leetcode.com/problems/find-customer-referee/) | Easy | [View Solution](./0584-Find-Customer-Referee.md) |
 | 3 | [595. Big Countries](https://leetcode.com/problems/big-countries/) | Easy | [View Solution](./0595-Big-Countries.md) |
 | 4 | [1148. Article Views I](https://leetcode.com/problems/article-views-i/) | Easy | [View Solution](./1148-Article-Views-I.md) |
-| 5 | [1683. Invalid Tweets](https://leetcode.com/problems/invalid-tweets/) | Easy | — |
-
+| 5 | [1683. Invalid Tweets](https://leetcode.com/problems/invalid-tweets/) | Easy | [View Solution](./1683-Invalid-Tweets.md) |
 ## Concepts Covered
 
 - SELECT
