@@ -5,7 +5,7 @@
 | No. | Problem | Difficulty | Solution |
 |---|---|---|---|
 | 1 | [620. Not Boring Movies](https://leetcode.com/problems/not-boring-movies/) | Easy | [View Solution](./0620-Not-Boring-Movies.md) |
-| 2 | [1251. Average Selling Price](https://leetcode.com/problems/average-selling-price/) | Easy | — |
+| 2 | [1251. Average Selling Price](https://leetcode.com/problems/average-selling-price/) | Easy | [View Solution](./1251-Average-Selling-Price.md) |
 | 3 | [1075. Project Employees I](https://leetcode.com/problems/project-employees-i/) | Easy | — |
 | 4 | [1633. Percentage of Users Attended a Contest](https://leetcode.com/problems/percentage-of-users-attended-a-contest/) | Easy | — |
 | 5 | [1211. Queries Quality and Percentage](https://leetcode.com/problems/queries-quality-and-percentage/) | Easy | — |
