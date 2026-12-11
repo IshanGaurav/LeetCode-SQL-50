@@ -11,7 +11,7 @@
 | 5 | [1661. Average Time of Process per Machine](https://leetcode.com/problems/average-time-of-process-per-machine/) | Easy | [View Solution](./1661-Average-Time-of-Process-per-Machine.md) |
 | 6 | [577. Employee Bonus](https://leetcode.com/problems/employee-bonus/) | Easy | [View Solution](./0577-Employee-Bonus.md) |
 | 7 | [1280. Students and Examinations](https://leetcode.com/problems/students-and-examinations/) | Easy | [View Solution](./1280-Students-and-Examinations.md) |
-| 8 | [570. Managers with at Least 5 Direct Reports](https://leetcode.com/problems/managers-with-at-least-5-direct-reports/) | Medium | — |
+| 8 | [570. Managers with at Least 5 Direct Reports](https://leetcode.com/problems/managers-with-at-least-5-direct-reports/) | Medium | [View Solution](./0570-Managers-with-at-Least-5-Direct-Reports.md) |
 | 9 | [1934. Confirmation Rate](https://leetcode.com/problems/confirmation-rate/) | Medium | — |
 
 ## Concepts Covered
