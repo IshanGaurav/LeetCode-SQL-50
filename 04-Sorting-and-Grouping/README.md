@@ -5,7 +5,7 @@
 | No. | Problem | Difficulty | Solution |
 |---|---|---|---|
 | 1 | [2356. Number of Unique Subjects Taught by Each Teacher](https://leetcode.com/problems/number-of-unique-subjects-taught-by-each-teacher/) | Easy | [View Solution](./2356-Number-of-Unique-Subjects-Taught-by-Each-Teacher.md) |
-| 2 | [1141. User Activity for the Past 30 Days I](https://leetcode.com/problems/user-activity-for-the-past-30-days-i/) | Easy | — |
+| 2 | [1141. User Activity for the Past 30 Days I](https://leetcode.com/problems/user-activity-for-the-past-30-days-i/) | Easy | [View Solution](./1141-User-Activity-for-the-Past-30-Days-I.md) |
 | 3 | [1070. Product Sales Analysis III](https://leetcode.com/problems/product-sales-analysis-iii/) | Medium | — |
 | 4 | [596. Classes With at Least 5 Students](https://leetcode.com/problems/classes-with-at-least-5-students/) | Easy | — |
 | 5 | [1729. Find Followers Count](https://leetcode.com/problems/find-followers-count/) | Easy | — |
