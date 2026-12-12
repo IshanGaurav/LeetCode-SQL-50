@@ -9,7 +9,7 @@
 | 3 | [1070. Product Sales Analysis III](https://leetcode.com/problems/product-sales-analysis-iii/) | Medium | [View Solution](./1070-Product-Sales-Analysis-III.md) |
 | 4 | [596. Classes With at Least 5 Students](https://leetcode.com/problems/classes-with-at-least-5-students/) | Easy | [View Solution](./0596-Classes-With-at-Least-5-Students.md) |
 | 5 | [1729. Find Followers Count](https://leetcode.com/problems/find-followers-count/) | Easy | [View Solution](./1729-Find-Followers-Count.md) |
-| 6 | [619. Biggest Single Number](https://leetcode.com/problems/biggest-single-number/) | Easy | — |
+| 6 | [619. Biggest Single Number](https://leetcode.com/problems/biggest-single-number/) | Easy | [View Solution](./0619-Biggest-Single-Number.md) |
 | 7 | [1045. Customers Who Bought All Products](https://leetcode.com/problems/customers-who-bought-all-products/) | Medium | — |
 
 ## Concepts Covered
