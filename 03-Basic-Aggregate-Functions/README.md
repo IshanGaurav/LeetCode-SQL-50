@@ -11,8 +11,7 @@
 | 5 | [1211. Queries Quality and Percentage](https://leetcode.com/problems/queries-quality-and-percentage/) | Easy | [View Solution](./1211-Queries-Quality-and-Percentage.md) |
 | 6 | [1193. Monthly Transactions I](https://leetcode.com/problems/monthly-transactions-i/) | Medium | [View Solution](./1193-Monthly-Transactions-I.md) |
 | 7 | [1174. Immediate Food Delivery II](https://leetcode.com/problems/immediate-food-delivery-ii/) | Medium | [View Solution](./1174-Immediate-Food-Delivery-II.md) |
-| 8 | [550. Game Play Analysis IV](https://leetcode.com/problems/game-play-analysis-iv/) | Medium | — |
-
+| 8 | [550. Game Play Analysis IV](https://leetcode.com/problems/game-play-analysis-iv/) | Medium | [View Solution](./0550-Game-Play-Analysis-IV.md) |
 ## Concepts Covered
 
 - COUNT()
