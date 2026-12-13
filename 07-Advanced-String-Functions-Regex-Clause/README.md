@@ -9,7 +9,7 @@
 | 3 | [196. Delete Duplicate Emails](https://leetcode.com/problems/delete-duplicate-emails/) | Easy | [View Solution](./0196-Delete-Duplicate-Emails.md) |
 | 4 | [176. Second Highest Salary](https://leetcode.com/problems/second-highest-salary/) | Medium | [View Solution](./0176-Second-Highest-Salary.md) |
 | 5 | [1484. Group Sold Products By The Date](https://leetcode.com/problems/group-sold-products-by-the-date/) | Easy | [View Solution](./1484-Group-Sold-Products-By-The-Date.md) |
-| 6 | [1327. List the Products Ordered in a Period](https://leetcode.com/problems/list-the-products-ordered-in-a-period/) | Easy | — |
+| 6 | [1327. List the Products Ordered in a Period](https://leetcode.com/problems/list-the-products-ordered-in-a-period/) | Easy | [View Solution](./1327-List-the-Products-Ordered-in-a-Period.md) |
 | 7 | [1517. Find Users With Valid E-Mails](https://leetcode.com/problems/find-users-with-valid-e-mails/) | Easy | — |
 
 ## Concepts Covered
