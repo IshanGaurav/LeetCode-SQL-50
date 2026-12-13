@@ -6,7 +6,7 @@
 |---|---|---|---|
 | 1 | [1978. Employees Whose Manager Left the Company](https://leetcode.com/problems/employees-whose-manager-left-the-company/) | Easy | [View Solution](./1978-Employees-Whose-Manager-Left-the-Company.md) |
 | 2 | [626. Exchange Seats](https://leetcode.com/problems/exchange-seats/) | Medium | [View Solution](./0626-Exchange-Seats.md) |
-| 3 | [1341. Movie Rating](https://leetcode.com/problems/movie-rating/) | Medium | — |
+| 3 | [1341. Movie Rating](https://leetcode.com/problems/movie-rating/) | Medium | [View Solution](./1341-Movie-Rating.md) |
 | 4 | [1321. Restaurant Growth](https://leetcode.com/problems/restaurant-growth/) | Medium | — |
 | 5 | [602. Friend Requests II: Who Has the Most Friends](https://leetcode.com/problems/friend-requests-ii-who-has-the-most-friends/) | Medium | — |
 | 6 | [585. Investments in 2016](https://leetcode.com/problems/investments-in-2016/) | Medium | — |
