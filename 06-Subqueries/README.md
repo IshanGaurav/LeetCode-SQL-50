@@ -10,8 +10,7 @@
 | 4 | [1321. Restaurant Growth](https://leetcode.com/problems/restaurant-growth/) | Medium | [View Solution](./1321-Restaurant-Growth.md) |
 | 5 | [602. Friend Requests II: Who Has the Most Friends](https://leetcode.com/problems/friend-requests-ii-who-has-the-most-friends/) | Medium | [View Solution](./0602-Friend-Requests-II-Who-Has-the-Most-Friends.md) |
 | 6 | [585. Investments in 2016](https://leetcode.com/problems/investments-in-2016/) | Medium | [View Solution](./0585-Investments-in-2016.md) |
-| 7 | [185. Department Top Three Salaries](https://leetcode.com/problems/department-top-three-salaries/) | Hard | — |
-
+| 7 | [185. Department Top Three Salaries](https://leetcode.com/problems/department-top-three-salaries/) | Hard | [View Solution](./0185-Department-Top-Three-Salaries.md) |
 ## Concepts Covered
 
 - Subqueries
