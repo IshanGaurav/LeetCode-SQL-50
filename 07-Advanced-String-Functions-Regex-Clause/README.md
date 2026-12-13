@@ -5,7 +5,7 @@
 | No. | Problem | Difficulty | Solution |
 |---|---|---|---|
 | 1 | [1667. Fix Names in a Table](https://leetcode.com/problems/fix-names-in-a-table/) | Easy | [View Solution](./1667-Fix-Names-in-a-Table.md) |
-| 2 | [1527. Patients With a Condition](https://leetcode.com/problems/patients-with-a-condition/) | Easy | — |
+| 2 | [1527. Patients With a Condition](https://leetcode.com/problems/patients-with-a-condition/) | Easy | [View Solution](./1527-Patients-With-a-Condition.md) |
 | 3 | [196. Delete Duplicate Emails](https://leetcode.com/problems/delete-duplicate-emails/) | Easy | — |
 | 4 | [176. Second Highest Salary](https://leetcode.com/problems/second-highest-salary/) | Medium | — |
 | 5 | [1484. Group Sold Products By The Date](https://leetcode.com/problems/group-sold-products-by-the-date/) | Easy | — |
