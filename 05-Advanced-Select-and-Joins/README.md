@@ -5,7 +5,7 @@
 | No. | Problem | Difficulty | Solution |
 |---|---|---|---|
 | 1 | [1731. The Number of Employees Which Report to Each Employee](https://leetcode.com/problems/the-number-of-employees-which-report-to-each-employee/) | Easy | [View Solution](./1731-The-Number-of-Employees-Which-Report-to-Each-Employee.md) |
-| 2 | [1789. Primary Department for Each Employee](https://leetcode.com/problems/primary-department-for-each-employee/) | Easy | — |
+| 2 | [1789. Primary Department for Each Employee](https://leetcode.com/problems/primary-department-for-each-employee/) | Easy | [View Solution](./1789-Primary-Department-for-Each-Employee.md) |
 | 3 | [610. Triangle Judgement](https://leetcode.com/problems/triangle-judgement/) | Easy | — |
 | 4 | [180. Consecutive Numbers](https://leetcode.com/problems/consecutive-numbers/) | Medium | — |
 | 5 | [1164. Product Price at a Given Date](https://leetcode.com/problems/product-price-at-a-given-date/) | Medium | — |
